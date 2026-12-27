@@ -54,14 +54,15 @@ const siteSettingsSchema = new mongoose.Schema(
     },
     aboutSubheading: {
       type: String,
-      default: 'A quiet-luxury Indian fashion house born from heirloom looms and modern tailoring.',
+      default:
+        'The creative vision of Ballia fashion designer Khushi Yadav—blending heirloom Indian textiles, bespoke tailoring, and timeless feminine poise.',
     },
     aboutStory: {
       type: [String],
       default: [
-        'Founded in Mumbai, VEDARA bridges centuries-old Indian textile artistry with effortless contemporary silhouettes. Each garment begins on handlooms across Chanderi, Varanasi, and Bhuj, where master weavers translate quiet luxury into tactile silk, organza, and breathable cotton-linen.',
-        'Our design philosophy rejects seasonal excess in favour of enduring poise. Whether it is a hand-embroidered festive lehenga, a tailored raw-silk kurta set, or a fluid crepe evening drape, every piece is cut with architectural precision and finished with heirloom detailing.',
-        'At our Kala Ghoda atelier, we believe dressing is an intimate ritual. From bespoke custom sizing to personal styling consultations, VEDARA invites women to wear heritage with quiet confidence.',
+        'Founded by fashion designer Khushi Yadav in Ratsar, Ballia, VEDARA’s evolution into VEDA — House of Couture was born from a lifelong love for Indian textiles, intricate handwork, and the quiet confidence of a well-tailored silhouette.',
+        'Growing up in Ballia, Khushi saw firsthand how a thoughtfully chosen saree, a hand-stitched suit, or a crisp length of than fabric could turn everyday moments and family celebrations into lasting memories. Her vision is simple: to bring refined, boutique-grade fashion and bespoke tailoring right to the heart of Ballia.',
+        'At VEDA, every piece is curated with intention—from unstitched designer suits, pure handloom sarees, and premium fabrics by the meter to custom-stitched bridal lehengas and festive couture. Each garment passes through the hands of skilled tailors and artisans who honour traditional craftsmanship while embracing contemporary elegance.',
       ],
     },
     aboutImage: {
@@ -71,7 +72,8 @@ const siteSettingsSchema = new mongoose.Schema(
     },
     aboutCraftsmanshipQuote: {
       type: String,
-      default: 'True luxury whispers—in the fall of pure silk, the patience of hand-zari, and a silhouette that feels unmistakably yours.',
+      default:
+        'Every woman deserves a garment that honours her roots while feeling effortlessly hers—from the first drape of fabric to the final stitch.',
     },
   },
   { timestamps: true }
