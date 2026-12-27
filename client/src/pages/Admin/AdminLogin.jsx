@@ -46,7 +46,7 @@ export default function AdminLogin() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@vedara.in"
+              placeholder="Enter admin email"
               className="w-full bg-[#FAF8F5] border border-[#E5DDD3] px-4 py-3 text-xs focus:outline-none focus:border-[#2C221E]"
             />
           </div>
@@ -75,13 +75,9 @@ export default function AdminLogin() {
         </form>
 
         <div className="mt-6 pt-5 border-t border-[#E5DDD3] text-center">
-          <p className="text-[11px] text-[#6E625B]">
-            Seeded Admin: <span className="text-[#2C221E]">admin@vedara.in</span> /{' '}
-            <span className="text-[#2C221E]">Vedara@2026</span>
-          </p>
           <Link
             to="/"
-            className="inline-block mt-3 text-[11px] uppercase tracking-[0.16em] text-[#6E625B] hover:text-[#2C221E] underline underline-offset-4"
+            className="inline-block text-[11px] uppercase tracking-[0.16em] text-[#6E625B] hover:text-[#2C221E] underline underline-offset-4"
           >
             Return to Storefront
           </Link>
