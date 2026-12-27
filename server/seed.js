@@ -9,32 +9,39 @@ const SiteSettings = require('./models/SiteSettings');
 
 const categoriesData = [
   {
-    name: 'Ethnic Wear',
-    slug: 'ethnic-wear',
-    description: 'Handwoven kurtas, anarkalis, and contemporary festive separates crafted in pure silk and chanderi.',
+    name: 'Suits',
+    slug: 'suits',
+    description: 'Handwoven Chanderi, Anarkali, and unstitched designer suit sets tailored for effortless grace.',
     image: 'https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=900&q=85',
     displayOrder: 1,
   },
   {
-    name: 'Western Wear',
-    slug: 'western-wear',
-    description: 'Architectural linen blazers, fluid silk dresses, and tailored trousers with quiet-luxury poise.',
-    image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85',
+    name: 'Sarees',
+    slug: 'sarees',
+    description: 'Heirloom Banarasi Katan silk, Paithani, and handloom organza sarees with artisanal zari.',
+    image: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85',
     displayOrder: 2,
   },
   {
-    name: 'Traditional Wear',
-    slug: 'traditional-wear',
-    description: 'Heirloom Banarasi sarees, hand-embroidered lehengas, and zari-kissed bridal trousseaus.',
-    image: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85',
+    name: 'Fabrics (Than / Cloth)',
+    slug: 'fabrics',
+    description: 'Pure silk, Belgian linen, organic mulmul, and hand-block printed than fabrics sold by the meter.',
+    image: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85',
     displayOrder: 3,
   },
   {
-    name: 'Everyday Essentials',
-    slug: 'everyday-essentials',
-    description: 'Breathable mulmul co-ords, organic cotton tunics, and effortless daily silhouettes.',
-    image: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85',
+    name: 'Tailoring (Stitching)',
+    slug: 'tailoring',
+    description: 'Bespoke blouse, suit, and bridal lehenga stitching by our master tailors in Ratsar, Ballia.',
+    image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85',
     displayOrder: 4,
+  },
+  {
+    name: 'Lehenga & Designer Wear',
+    slug: 'lehenga-designer-wear',
+    description: 'Bridal zardozi lehengas, Lucknowi chikankari ensembles, and statement festive couture.',
+    image: 'https://images.unsplash.com/photo-1594463750939-ebb28c3f7f75?auto=format&fit=crop&w=900&q=85',
+    displayOrder: 5,
   },
 ];
 
@@ -47,8 +54,8 @@ const buildProducts = (catMap) => [
     fabricDetails: '75% Pure Chanderi Silk, 25% Mulberry Silk. Lined with breathable cotton voile.',
     careInstructions: 'Dry clean only. Steam press on low heat with a muslin cloth.',
     sizingNotes: 'Relaxed straight fit. True to size. Model is 5\'8" wearing size S.',
-    category: catMap['ethnic-wear'],
-    categorySlug: 'ethnic-wear',
+    category: catMap['suits'],
+    categorySlug: 'suits',
     price: 16500,
     discountPrice: 13900,
     images: [
@@ -79,8 +86,8 @@ const buildProducts = (catMap) => [
     fabricDetails: 'Pure Silk Tissue with hand-embroidered zardozi & resham detailing.',
     careInstructions: 'Specialist dry clean only. Store folded in acid-free tissue.',
     sizingNotes: 'Fitted bodice with flared kalis. Custom length available via WhatsApp.',
-    category: catMap['ethnic-wear'],
-    categorySlug: 'ethnic-wear',
+    category: catMap['suits'],
+    categorySlug: 'suits',
     price: 28500,
     discountPrice: null,
     images: [
@@ -111,8 +118,8 @@ const buildProducts = (catMap) => [
     fabricDetails: '100% Handloom Silk Organza with pure crepe lining.',
     careInstructions: 'Dry clean only. Keep away from moisture.',
     sizingNotes: 'True to size. Elasticated sharara waist with side zip.',
-    category: catMap['ethnic-wear'],
-    categorySlug: 'ethnic-wear',
+    category: catMap['suits'],
+    categorySlug: 'suits',
     price: 19800,
     discountPrice: 17200,
     images: [
@@ -143,8 +150,8 @@ const buildProducts = (catMap) => [
     fabricDetails: '100% European Flax Linen with cupro satin half-lining.',
     careInstructions: 'Dry clean recommended or gentle cold hand wash.',
     sizingNotes: 'Structured shoulder, relaxed waist. Take your normal size.',
-    category: catMap['western-wear'],
-    categorySlug: 'western-wear',
+    category: catMap['tailoring'],
+    categorySlug: 'tailoring',
     price: 14500,
     discountPrice: null,
     images: [
@@ -175,8 +182,8 @@ const buildProducts = (catMap) => [
     fabricDetails: '100% 22-Momme Mulberry Silk Charmeuse.',
     careInstructions: 'Dry clean only. Hang on padded hanger.',
     sizingNotes: 'Bias cut adapts gracefully to curves. Model is 5\'9" wearing size S.',
-    category: catMap['western-wear'],
-    categorySlug: 'western-wear',
+    category: catMap['tailoring'],
+    categorySlug: 'tailoring',
     price: 12900,
     discountPrice: 10900,
     images: [
@@ -207,8 +214,8 @@ const buildProducts = (catMap) => [
     fabricDetails: '65% Viscose, 35% Fine Merino Wool.',
     careInstructions: 'Dry clean only.',
     sizingNotes: 'High-rise waist with generous leg drape.',
-    category: catMap['western-wear'],
-    categorySlug: 'western-wear',
+    category: catMap['tailoring'],
+    categorySlug: 'tailoring',
     price: 15800,
     discountPrice: null,
     images: [
@@ -239,8 +246,8 @@ const buildProducts = (catMap) => [
     fabricDetails: '100% Pure Katan Mulberry Silk with tested gold zari. Includes unstitched blouse piece.',
     careInstructions: 'Dry clean only. Refold periodically to preserve zari.',
     sizingNotes: '5.5 meters saree + 0.9 meters matching blouse fabric.',
-    category: catMap['traditional-wear'],
-    categorySlug: 'traditional-wear',
+    category: catMap['sarees'],
+    categorySlug: 'sarees',
     price: 42000,
     discountPrice: 37500,
     images: [
@@ -271,8 +278,8 @@ const buildProducts = (catMap) => [
     fabricDetails: 'Pure Georgette with hand-worked Chikankari & Mukaish.',
     careInstructions: 'Specialist dry clean only.',
     sizingNotes: 'Bespoke blouse tailoring available on enquiry.',
-    category: catMap['traditional-wear'],
-    categorySlug: 'traditional-wear',
+    category: catMap['lehenga-designer-wear'],
+    categorySlug: 'lehenga-designer-wear',
     price: 54000,
     discountPrice: null,
     images: [
@@ -303,8 +310,8 @@ const buildProducts = (catMap) => [
     fabricDetails: '100% Pure Mulberry Silk handwoven in Yeola.',
     careInstructions: 'Dry clean only. Store wrapped in pure cotton.',
     sizingNotes: 'Standard 6.2 meters including unstitched blouse piece.',
-    category: catMap['traditional-wear'],
-    categorySlug: 'traditional-wear',
+    category: catMap['sarees'],
+    categorySlug: 'sarees',
     price: 36000,
     discountPrice: 32400,
     images: [
@@ -335,8 +342,8 @@ const buildProducts = (catMap) => [
     fabricDetails: '100% GOTS-Certified Organic Cotton Mulmul.',
     careInstructions: 'Gentle cold machine wash or hand wash. Line dry in shade.',
     sizingNotes: 'Relaxed, airy silhouette. Size down for a closer fit.',
-    category: catMap['everyday-essentials'],
-    categorySlug: 'everyday-essentials',
+    category: catMap['fabrics'],
+    categorySlug: 'fabrics',
     price: 6800,
     discountPrice: 5400,
     images: [
@@ -367,8 +374,8 @@ const buildProducts = (catMap) => [
     fabricDetails: '60% European Linen, 40% Handloom Cotton.',
     careInstructions: 'Cold hand wash separately with mild detergent.',
     sizingNotes: 'Easy A-line tunic fit.',
-    category: catMap['everyday-essentials'],
-    categorySlug: 'everyday-essentials',
+    category: catMap['fabrics'],
+    categorySlug: 'fabrics',
     price: 5900,
     discountPrice: null,
     images: [
@@ -399,8 +406,8 @@ const buildProducts = (catMap) => [
     fabricDetails: '100% Lenzing Modal Satin.',
     careInstructions: 'Gentle hand wash cold, steam lightly.',
     sizingNotes: 'Adjustable wrap waist fits flexibly across sizes.',
-    category: catMap['everyday-essentials'],
-    categorySlug: 'everyday-essentials',
+    category: catMap['fabrics'],
+    categorySlug: 'fabrics',
     price: 7900,
     discountPrice: 6500,
     images: [
@@ -461,15 +468,16 @@ const seedDatabase = async () => {
     }
     console.log('Categories ready:', Object.keys(catMap).length);
 
-    // 4. Products (idempotent by slug)
+    // 4. Products (upsert by slug so categories stay in sync)
     const productsData = buildProducts(catMap);
     const createdProducts = [];
     for (const p of productsData) {
-      let existing = await Product.findOne({ slug: p.slug });
-      if (!existing) {
-        existing = await Product.create(p);
-      }
-      createdProducts.push(existing);
+      const doc = await Product.findOneAndUpdate(
+        { slug: p.slug },
+        { $set: p },
+        { new: true, upsert: true, runValidators: true }
+      );
+      createdProducts.push(doc);
     }
     console.log('Products ready:', createdProducts.length);
 

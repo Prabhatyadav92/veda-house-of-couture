@@ -135,15 +135,15 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 text-center">
             {[
-              { title: 'Suits', sub: 'Designer & Unstitched' },
-              { title: 'Sarees', sub: 'Silk & Handloom' },
-              { title: 'Fabrics', sub: 'Than / Cloth' },
-              { title: 'Tailoring', sub: 'Bespoke Stitching' },
-              { title: 'Lehenga & Designer Wear', sub: 'Bridal & Festive' },
+              { title: 'Suits', sub: 'Designer & Unstitched', slug: 'suits' },
+              { title: 'Sarees', sub: 'Silk & Handloom', slug: 'sarees' },
+              { title: 'Fabrics', sub: 'Than / Cloth', slug: 'fabrics' },
+              { title: 'Tailoring', sub: 'Bespoke Stitching', slug: 'tailoring' },
+              { title: 'Lehenga & Designer Wear', sub: 'Bridal & Festive', slug: 'lehenga-designer-wear' },
             ].map((item) => (
               <Link
                 key={item.title}
-                to="/shop"
+                to={`/collections/${item.slug}`}
                 className="py-2 px-3 hover:bg-[#FAF8F5] transition-colors border border-transparent hover:border-[#E5DDD3]"
               >
                 <p className="font-serif text-base sm:text-lg text-[#2C221E] tracking-wide">
@@ -177,7 +177,7 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
           {categories.map((cat, idx) => (
             <motion.div
               key={cat._id}
